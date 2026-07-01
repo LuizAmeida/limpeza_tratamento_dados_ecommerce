@@ -104,16 +104,5 @@ O projeto seguiu uma abordagem estruturada em etapas:
 - [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LuizAlmeida)
 
 
+
 ## ⭐ Este projeto faz parte do meu Bootcamp em Análise de Dados na TripleTen.
-
-````
-## 🎯 RESUMO DO QUE FAZER
-
-| Ação | Status |
-|------|--------|
-| Criar repositório `limpeza_tratamento_dados_ecommerce` | ⬜ |
-| Fazer upload do arquivo `.ipynb` | ⬜ |
-| Adicionar README.md com o texto acima | ⬜ |
-| Adicionar tópico `tripleten` | ⬜ |
-| Fixar (pinned) no perfil | ⬜ |
-````
